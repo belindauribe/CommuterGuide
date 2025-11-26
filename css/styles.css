@@ -1,0 +1,203 @@
+/* DEVELOPER: Belinda Uribe, IS117-xxx, Fall 2025 */
+
+
+body {
+  background-color: #ffffff; 
+  color: #222;
+  font-size: 1em;
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar-custom {
+  background-color: #8B0000; }
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: #fff;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link:focus {
+  color: #FFD700; 
+}
+
+
+.btn-custom {
+  background-color: #8B0000;
+  color: #fff;
+  border: none;
+}
+
+.btn-custom:hover {
+  background-color: #660000;
+}
+
+.card {
+  border: 1px solid #660000;
+}
+
+.card-title {
+  color: #8B0000;
+}
+
+.header-section {
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+footer {
+  background-color: #660000;
+  color: #fff;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+img.left {
+  float: left;
+  margin: 0 15px 15px 0;
+  width: 50%;
+}
+
+img.right {
+  float: right;
+  margin: 0 0 15px 15px;
+  width: 50%;
+}
+
+ul, ol {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+#contact {
+  
+  padding: 20px;   
+
+#contact form input,
+#contact form textarea {
+  margin-bottom: 15px; 
+  width: 100%;          
+}
+
+#contact button {
+  margin-top: 20px;
+}
+
+main img {
+  max-width: 250px;     
+  width: 100%;      
+  float: left;          
+  margin-right: 20px;   
+  margin-bottom: 15px;   
+}
+
+@media (max-width: 992px) {
+  main img {
+    float: none;         
+    display: block;
+    margin: 0 auto 20px;  
+  }
+}
+
+
+main {
+  padding: 20px;
+}
+
+.mental-img {
+  max-width: 250px;        
+  width: 100%;             
+  float: left;             
+  margin-right: 20px;      
+  margin-bottom: 15px;    
+  border-radius: 8px;      
+  object-fit: cover;      
+}
+
+@media (max-width: 992px) {
+  .mental-img {
+    float: none;          
+    display: block;
+    margin: 0 auto 20px;   
+  }
+}
+
+
+main {
+  padding: 20px;
+}
+
+=.about-page .about-img {
+  max-width: 500px;      
+  width: 100%;         
+  float: left;           
+  margin-right: 20px;    
+  margin-bottom: 20px;   
+  border-radius: 8px;    
+  object-fit: cover;     
+}
+
+@media (max-width: 992px) {
+  .about-page .about-img {
+    float: none;        
+    display: block;
+    margin: 0 auto 20px; 
+  }
+}
+
+
+@media (max-width: 375px) {
+  img.left, img.right {
+    float: none;
+    width: 100%;
+    margin: 0 0 15px 0;
+  }
+
+  .card {
+    margin-bottom: 15px;
+  }
+
+  .header-section h1 {
+    font-size: 1.5em;
+  }
+
+  .header-section p {
+    font-size: 0.9em;
+  }
+
+  .navbar-custom {
+    font-size: 0.9em;
+  }
+}
+
+
+.wellness-img {
+  max-width: 250px;      
+  width: 100%;            
+  float: left;             
+  margin-right: 20px;      
+  margin-bottom: 15px;     
+  border-radius: 8px;      
+  object-fit: cover;       
+}
+
+@media (max-width: 992px) {
+  .wellness-img {
+    float: none;         
+    display: block;
+    margin: 0 auto 20px;  
+  }
+}
+
+.header-img {
+  width: 80px;            
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;     
+}
+
+.page-header {
+  border-bottom: 2px solid #ddd; 
+  padding-bottom: 10px;
+}
